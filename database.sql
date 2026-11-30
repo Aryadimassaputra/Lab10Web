@@ -1,0 +1,28 @@
+CREATE DATABASE IF NOT EXISTS latihan_oop CHARACTER SET utf8mb4;
+USE latihan_oop;
+
+CREATE TABLE IF NOT EXISTS users (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    nama VARCHAR(100) NOT NULL,
+    email VARCHAR(120) NOT NULL UNIQUE
+);
+
+CREATE TABLE IF NOT EXISTS artikel (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    judul VARCHAR(150) NOT NULL,
+    kategori VARCHAR(50) NOT NULL,
+    status VARCHAR(20) NOT NULL DEFAULT 'draft',
+    tag VARCHAR(150) NULL,
+    isi TEXT NOT NULL,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+
+-- tabel CRUD dari Praktikum 8/9 (sesuaikan kolom jika berbeda)
+CREATE TABLE IF NOT EXISTS data_barang (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    nama VARCHAR(100) NOT NULL,
+    kategori VARCHAR(50) NOT NULL,
+    harga_beli INT NOT NULL DEFAULT 0,
+    harga_jual INT NOT NULL DEFAULT 0,
+    stok INT NOT NULL DEFAULT 0
+);
