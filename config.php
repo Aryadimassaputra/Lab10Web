@@ -1,4 +1,5 @@
 <?php
+<<<<<<< HEAD
 // Sesuaikan dengan pengaturan MySQL XAMPP/Laragon Anda.
 define('DB_HOST', '127.0.0.1');
 define('DB_USER', 'root');
@@ -8,3 +9,13 @@ define('DB_NAME', 'praktikum11');
 define('BASE_URL', '');
 // false = tidak memerlukan mod_rewrite; URL memakai index.php?route=...
 define('PRETTY_URLS', false);
+=======
+$config = [
+    "host"     => "localhost",
+    "username" => "root",
+    "password" => "",
+    "db_name"  => "latihan_oop",
+    "base_url" => "/lab10_php_oop"   // sesuaikan dengan nama folder project
+];
+?>
+>>>>>>> origin/main

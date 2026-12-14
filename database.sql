@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 CREATE DATABASE IF NOT EXISTS praktikum11 CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
 USE praktikum11;
 CREATE TABLE IF NOT EXISTS users (
@@ -19,3 +20,33 @@ CREATE TABLE IF NOT EXISTS articles (
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 -- Buat akun melalui form registrasi. Untuk menjadikannya admin setelah terdaftar:
 -- UPDATE users SET role='admin' WHERE email='email-anda@example.com';
+=======
+CREATE DATABASE IF NOT EXISTS latihan_oop CHARACTER SET utf8mb4;
+USE latihan_oop;
+
+CREATE TABLE IF NOT EXISTS users (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    nama VARCHAR(100) NOT NULL,
+    email VARCHAR(120) NOT NULL UNIQUE
+);
+
+CREATE TABLE IF NOT EXISTS artikel (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    judul VARCHAR(150) NOT NULL,
+    kategori VARCHAR(50) NOT NULL,
+    status VARCHAR(20) NOT NULL DEFAULT 'draft',
+    tag VARCHAR(150) NULL,
+    isi TEXT NOT NULL,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+
+-- tabel CRUD dari Praktikum 8/9 (sesuaikan kolom jika berbeda)
+CREATE TABLE IF NOT EXISTS data_barang (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    nama VARCHAR(100) NOT NULL,
+    kategori VARCHAR(50) NOT NULL,
+    harga_beli INT NOT NULL DEFAULT 0,
+    harga_jual INT NOT NULL DEFAULT 0,
+    stok INT NOT NULL DEFAULT 0
+);
+>>>>>>> origin/main
